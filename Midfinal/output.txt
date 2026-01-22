@@ -1,0 +1,53 @@
+TOKENS FOUND:
+int
+main
+(
+)
+{
+int
+x
+,
+y
+;
+x
+=
+20
+;
+cout
+<
+<
+"
+Hello
+"
+;
+return
+0
+;
+}
+
+--- SYMBOL TABLE ---
+int : Keyword
+main : Keyword
+( : Symbol
+) : Symbol
+{ : Symbol
+int : Keyword
+x : Identifier
+, : Symbol
+y : Identifier
+; : Symbol
+x : Identifier
+= : Symbol
+20 : Number
+; : Symbol
+cout : Keyword
+< : Symbol
+< : Symbol
+" : Symbol
+Hello : Identifier
+" : Symbol
+; : Symbol
+return : Keyword
+0 : Number
+; : Symbol
+} : Symbol
